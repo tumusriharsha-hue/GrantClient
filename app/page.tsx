@@ -25,7 +25,6 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       name: siteMetadata.title,
-      alternateName: ["Grant Client", "grantclient.com"],
       url: SITE_URL,
       description: siteMetadata.description,
       publisher: {
