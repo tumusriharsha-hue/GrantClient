@@ -21,7 +21,7 @@
     "lint": "eslint",
     "install-hooks": "node scripts/install-git-hooks.mjs",
     "prepare": "node scripts/install-git-hooks.mjs",
-    "pre-push": "bash scripts/pre-push-check.sh"
+    "pre-push": "node scripts/pre-push-check.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.0",
